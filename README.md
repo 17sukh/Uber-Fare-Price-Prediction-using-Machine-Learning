@@ -56,8 +56,7 @@ Uber-Fare-Prediction/
 │
 ├── ml(p1).ipynb
 ├── README.md
-├── uber.csv
-└── requirements.txt
+└──uber.csv
 ```
 
 ---
@@ -152,12 +151,6 @@ Random Forest Regression generally performs better because it captures complex n
 git clone https://github.com/yourusername/Uber-Fare-Prediction.git
 ```
 
-### Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
 ### Launch Notebook
 
 ```bash
@@ -238,9 +231,7 @@ Performance Comparison
 
 ## 👩‍💻 Author
 
-**Vaishali Tamboli**
-
-Bachelor of Engineering (Computer Engineering)
+**Sukhada Tamboli**
 
 Interested in:
 - Data Science
